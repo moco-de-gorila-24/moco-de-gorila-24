@@ -9,7 +9,7 @@ He trabajado con bases de datos, redes y seguridad.
 
 ## Backend
 
-`Java` `Supabase` `Stripe`
+`Java` `Python` `Supabase` `Stripe`
 
 ## Bases de datos
 
