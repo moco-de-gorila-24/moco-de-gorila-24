@@ -1,1 +1,1 @@
-# moco-de-gorilla-24
+<img src="./banner.svg" width="100%" alt="Luis Alonso Ortiz. Desarrollo web y backend desde Sonora, México. Java, TypeScript, React, Supabase y Stripe. Proyectos de bases de datos, redes y seguridad.">
