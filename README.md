@@ -1,1 +1,16 @@
-<img src="./banner.svg" width="100%" alt="Luis Alonso Ortiz. Desarrollo web y backend desde Sonora, México. Java, TypeScript, React, Supabase y Stripe. Proyectos de bases de datos, redes y seguridad.">
+# Hola, soy Luis Alonso Ortiz
+
+Hago aplicaciones web y proyectos en Java.
+He trabajado con bases de datos, redes y seguridad.
+
+## Frontend
+
+`TypeScript` `React` `HTML` `Tailwind CSS`
+
+## Backend
+
+`Java` `Supabase` `Stripe`
+
+## Bases de datos
+
+`PostgreSQL` `MySQL` `MongoDB`
